@@ -67,8 +67,9 @@ export default function LoginPage() {
                         <button
                             onClick={() => setShowPassword(!showPassword)}
                             type="button"
-                            className="btn btn-link btn-sm text-secondary">
-                            {showPassword ? "Ocultar" : "Mostrar"}
+                            className="btn btn-link btn-sm text-secondary"
+                            aria-label={showPassword ? "Ocultar senha" : "Mostrar senha"}>
+                            <i className={showPassword ? "bi bi-eye-slash" : "bi bi-eye"}></i>
                         </button>
                     </div>
                 </FormField>

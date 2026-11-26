@@ -169,3 +169,9 @@ a {
     font-size: 3rem;
   }
 }
+
+/* Esconde o botão nativo de mostrar senha do Edge (usamos o nosso próprio) */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+    display: none;
+}
